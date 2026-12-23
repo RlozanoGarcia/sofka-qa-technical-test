@@ -1,0 +1,11 @@
+CONCLUSIONES - EJERCICIO 1 E2E
+
+Estado de esta versión: implementación preparada; ejecución real pendiente.
+
+Validaciones diseñadas: agregado de dos productos, contenido y consistencia
+del total del carrito, datos del formulario, confirmación, identificador de
+orden e importe final.
+
+Hallazgos de ejecución: completar después de ejecutar mvn clean verify.
+Registrar cantidad de escenarios aprobados/fallidos, observaciones, fecha
+y ubicación de evidencias reales. No asumir resultados sin ejecutar.

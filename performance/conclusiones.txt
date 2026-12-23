@@ -1,0 +1,47 @@
+﻿CONCLUSIONES - PRUEBA DE RENDIMIENTO K6
+
+1. Se ejecutaron 1201 peticiones de autenticacion
+   durante una prueba de carga programada de 60 segundos.
+
+2. Se configuro una carga constante de 20 iteraciones
+   por segundo, obteniendo una tasa efectiva de 19.86 TPS.
+
+3. El tiempo promedio de respuesta fue de 451.41 ms.
+
+4. El tiempo maximo registrado fue de 1086.22 ms,
+   inferior al limite establecido de 1500 ms.
+
+5. El percentil 95 fue de 646.87 ms, lo que indica
+   que aproximadamente el 95% de las peticiones
+   respondieron dentro de dicho tiempo.
+
+6. No se registraron errores HTTP ni errores
+   funcionales de autenticacion.
+
+7. Se completaron 3603 validaciones exitosas,
+   sin validaciones fallidas.
+
+8. No se registraron iteraciones descartadas
+   ni interrumpidas.
+
+9. Los cinco umbrales configurados fueron cumplidos.
+
+10. El servicio presento un comportamiento estable
+    bajo las condiciones de carga evaluadas.
+
+RECOMENDACIONES
+
+- Ejecutar pruebas de estres en un ambiente autorizado.
+- Realizar pruebas de resistencia de mayor duracion.
+- Monitorear CPU, memoria y recursos del servidor.
+- Evaluar el comportamiento ante incrementos de carga.
+- Mantener la parametrizacion de datos de prueba.
+- Evitar exponer credenciales y tokens en los reportes.
+
+RESULTADO FINAL: EXITOSO
+
+Nota tecnica: Se programaron 20 TPS y se obtuvieron
+19.86 TPS efectivos durante el tiempo total de ejecucion.
+Se cumplieron los cinco umbrales configurados, aunque
+la tasa efectiva fue ligeramente inferior a 20 TPS.
+Herramienta utilizada: K6 2.4.0.

@@ -1,0 +1,37 @@
+# Java y Maven
+**/target/
+*.class
+*.log
+
+# IDE
+**/.idea/
+**/.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Archivos temporales
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
+~$*
+
+# Configuracion sensible
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Datos de autenticacion
+/performance/data/users.csv
+
+# Reportes duplicados
+/performance/reports/
+
+# Respaldos originales
+/sofka-e2e-serenity-v1/
+/sofka-e2e-serenity-v1.zip

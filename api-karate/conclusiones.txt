@@ -1,0 +1,38 @@
+﻿CONCLUSIONES - AUTOMATIZACION API KARATE
+
+1. Se ejecutaron satisfactoriamente los cuatro escenarios
+   funcionales de registro e inicio de sesion.
+
+2. El porcentaje de exito fue del 100%, sin errores
+   ni escenarios omitidos.
+
+3. Se comprobo que el servicio permite registrar nuevos
+   usuarios y rechaza usuarios duplicados.
+
+4. Se valido la generacion del token de autenticacion
+   para credenciales correctas.
+
+5. Se comprobaron los mensajes correspondientes a
+   contrasena incorrecta y usuario inexistente.
+
+6. Se observo que el servicio devuelve HTTP 200 incluso
+   ante determinados errores funcionales. Por ello,
+   es necesario validar tambien el cuerpo de la respuesta.
+
+7. Durante la primera ejecucion se identifico una
+   diferencia entre el formato esperado y el formato
+   real de la respuesta de registro. Se corrigio la
+   validacion y se obtuvo una ejecucion exitosa.
+
+8. El uso de usuarios dinamicos permite reducir la
+   dependencia de datos previamente registrados.
+
+RECOMENDACIONES
+
+- Evaluar el uso de codigos HTTP 4xx para errores
+  funcionales, segun el contrato de la API.
+- Incorporar pruebas de campos obligatorios.
+- Ampliar la cobertura de datos invalidos.
+- Evitar publicar tokens de autenticacion en reportes.
+
+RESULTADO FINAL: BUILD SUCCESS
